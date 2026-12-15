@@ -298,6 +298,14 @@
       "date": "2027-02-06",
       "time": "Showtime: 630pm Evening",
       "url": "https://hhplayhouse.com/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=7878594E-D775-4557-B028-B037075737F0&BOparam::WScontent::loadArticle::context_id=78B40AF9-C7A8-4E21-A660-952FBDED7651"
+    },
+    {
+      "label": "GET TICKETS",
+      "location": "10221 Wincopin Cir, Columbia, MD 21044",
+      "venue": "Collective Encore Night #1",
+      "date": "2027-02-26",
+      "time": "Showtime 8:00pm",
+      "url": "https://www.eventbrite.com/e/winslow-evening-of-the-eagles-night-one-tickets-2004957761637"
     }
   ]
 }
