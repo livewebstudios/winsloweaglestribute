@@ -280,8 +280,16 @@
       "venue": "Hunterdon Hills Dinner Theater",
       "location": "Hampton, NJ",
       "date": "2027-02-05",
-      "time": "Showtime 5:30pm",
+      "time": "Showtime 11:30pm - Matinee",
       "url": "https://hhplayhouse.com/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=7878594E-D775-4557-B028-B037075737F0&BOparam::WScontent::loadArticle::context_id=78B40AF9-C7A8-4E21-A660-952FBDED7651"
+    },
+    {
+      "label": "GET TICKETS",
+      "url": "https://hhplayhouse.com/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=7878594E-D775-4557-B028-B037075737F0&BOparam::WScontent::loadArticle::context_id=78B40AF9-C7A8-4E21-A660-952FBDED7651",
+      "venue": "Hunterdon Hills Dinner Theater",
+      "location": "Hampton, NJ",
+      "date": "2027-02-06",
+      "time": "Showtime: 11:30pm - Matinee"
     }
   ]
 }
